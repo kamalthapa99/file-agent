@@ -8,6 +8,8 @@
 ![No API Cost](https://img.shields.io/badge/Cost-$0-brightgreen?style=flat-square)
 
 ---
+<img width="1233" height="1124" alt="Screenshot 2026-05-03 205450" src="https://github.com/user-attachments/assets/cf0185d6-4e95-4479-b03e-6f81f87f63d0" />
+
 
 ## ✨ What is File Agent?
 
